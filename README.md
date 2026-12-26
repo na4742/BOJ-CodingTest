@@ -7,13 +7,13 @@
 ## 풀이 목록
 
 <!-- PROBLEMS:START -->
-총 **127** 문제
+총 **128** 문제
 
 | 티어 | 문제 수 |
 |:---:|:---:|
 | Gold | 2 |
 | Silver | 34 |
-| Bronze | 88 |
+| Bronze | 89 |
 | Unrated | 3 |
 
 <details>
@@ -69,11 +69,12 @@
 </details>
 
 <details>
-<summary><b>Bronze</b> (88)</summary>
+<summary><b>Bronze</b> (89)</summary>
 
 | 번호 | 문제 | 티어 | 언어 | 풀이 |
 |:---:|:---|:---:|:---:|:---:|
 | 1157 | [단어 공부](https://www.acmicpc.net/problem/1157) | Bronze I | C++17 | [코드](C%2B%2B/%EB%B0%B1%EC%A4%80/Bronze/1157.%E2%80%85%EB%8B%A8%EC%96%B4%E2%80%85%EA%B3%B5%EB%B6%80) |
+| 1157 | [단어 공부](https://www.acmicpc.net/problem/1157) | Bronze I | C# | [코드](C%23/%EB%B0%B1%EC%A4%80/Bronze/1157.%E2%80%85%EB%8B%A8%EC%96%B4%E2%80%85%EA%B3%B5%EB%B6%80) |
 | 1259 | [팰린드롬수](https://www.acmicpc.net/problem/1259) | Bronze I | C++17 | [코드](C%2B%2B/%EB%B0%B1%EC%A4%80/Bronze/1259.%E2%80%85%ED%8C%B0%EB%A6%B0%EB%93%9C%EB%A1%AC%EC%88%98) |
 | 1546 | [평균](https://www.acmicpc.net/problem/1546) | Bronze I | C++17 | [코드](C%2B%2B/%EB%B0%B1%EC%A4%80/Bronze/1546.%E2%80%85%ED%8F%89%EA%B7%A0) |
 | 2609 | [최대공약수와 최소공배수](https://www.acmicpc.net/problem/2609) | Bronze I | C++17 | [코드](C%2B%2B/%EB%B0%B1%EC%A4%80/Bronze/2609.%E2%80%85%EC%B5%9C%EB%8C%80%EA%B3%B5%EC%95%BD%EC%88%98%EC%99%80%E2%80%85%EC%B5%9C%EC%86%8C%EA%B3%B5%EB%B0%B0%EC%88%98) |
