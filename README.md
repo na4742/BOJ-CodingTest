@@ -7,20 +7,21 @@
 ## 풀이 목록
 
 <!-- PROBLEMS:START -->
-총 **125** 문제
+총 **126** 문제
 
 | 티어 | 문제 수 |
 |:---:|:---:|
-| Gold | 1 |
+| Gold | 2 |
 | Silver | 33 |
 | Bronze | 88 |
 | Unrated | 3 |
 
 <details>
-<summary><b>Gold</b> (1)</summary>
+<summary><b>Gold</b> (2)</summary>
 
 | 번호 | 문제 | 티어 | 언어 | 풀이 |
 |:---:|:---|:---:|:---:|:---:|
+| 2470 | [두 용액](https://www.acmicpc.net/problem/2470) | Gold V | C++17 | [코드](C%2B%2B/%EB%B0%B1%EC%A4%80/Gold/2470.%E2%80%85%EB%91%90%E2%80%85%EC%9A%A9%EC%95%A1) |
 | 7576 | [토마토](https://www.acmicpc.net/problem/7576) | Gold V | C++17 | [코드](C%2B%2B/%EB%B0%B1%EC%A4%80/Gold/7576.%E2%80%85%ED%86%A0%EB%A7%88%ED%86%A0) |
 
 </details>
