@@ -7,12 +7,12 @@
 ## 풀이 목록
 
 <!-- PROBLEMS:START -->
-총 **126** 문제
+총 **127** 문제
 
 | 티어 | 문제 수 |
 |:---:|:---:|
 | Gold | 2 |
-| Silver | 33 |
+| Silver | 34 |
 | Bronze | 88 |
 | Unrated | 3 |
 
@@ -27,7 +27,7 @@
 </details>
 
 <details>
-<summary><b>Silver</b> (33)</summary>
+<summary><b>Silver</b> (34)</summary>
 
 | 번호 | 문제 | 티어 | 언어 | 풀이 |
 |:---:|:---|:---:|:---:|:---:|
@@ -41,6 +41,7 @@
 | 1213 | [팰린드롬 만들기](https://www.acmicpc.net/problem/1213) | Silver III | C++17 | [코드](C%2B%2B/%EB%B0%B1%EC%A4%80/Silver/1213.%E2%80%85%ED%8C%B0%EB%A6%B0%EB%93%9C%EB%A1%AC%E2%80%85%EB%A7%8C%EB%93%A4%EA%B8%B0) |
 | 1929 | [소수 구하기](https://www.acmicpc.net/problem/1929) | Silver III | C++17 | [코드](C%2B%2B/%EB%B0%B1%EC%A4%80/Silver/1929.%E2%80%85%EC%86%8C%EC%88%98%E2%80%85%EA%B5%AC%ED%95%98%EA%B8%B0) |
 | 1966 | [프린터 큐](https://www.acmicpc.net/problem/1966) | Silver III | C++17 | [코드](C%2B%2B/%EB%B0%B1%EC%A4%80/Silver/1966.%E2%80%85%ED%94%84%EB%A6%B0%ED%84%B0%E2%80%85%ED%81%90) |
+| 3273 | [두 수의 합](https://www.acmicpc.net/problem/3273) | Silver III | C++17 | [코드](C%2B%2B/%EB%B0%B1%EC%A4%80/Silver/3273.%E2%80%85%EB%91%90%E2%80%85%EC%88%98%EC%9D%98%E2%80%85%ED%95%A9) |
 | 1920 | [수 찾기](https://www.acmicpc.net/problem/1920) | Silver IV | C++17 | [코드](C%2B%2B/%EB%B0%B1%EC%A4%80/Silver/1920.%E2%80%85%EC%88%98%E2%80%85%EC%B0%BE%EA%B8%B0) |
 | 2164 | [카드2](https://www.acmicpc.net/problem/2164) | Silver IV | C++17 | [코드](C%2B%2B/%EB%B0%B1%EC%A4%80/Silver/2164.%E2%80%85%EC%B9%B4%EB%93%9C2) |
 | 2839 | [설탕 배달](https://www.acmicpc.net/problem/2839) | Silver IV | C++17 | [코드](C%2B%2B/%EB%B0%B1%EC%A4%80/Silver/2839.%E2%80%85%EC%84%A4%ED%83%95%E2%80%85%EB%B0%B0%EB%8B%AC) |
